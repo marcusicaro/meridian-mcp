@@ -1,0 +1,44 @@
+{
+  "name": "meridian-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for timezone conversion and meeting-slot finding across distributed teams.",
+  "type": "module",
+  "bin": {
+    "meridian-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "timezone",
+    "meeting",
+    "claude",
+    "anthropic"
+  ],
+  "author": "Marcus Ícaro <marcusicaromc@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marcusicaro/meridian-mcp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "luxon": "^3.5.0"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
